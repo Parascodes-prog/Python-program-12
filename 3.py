@@ -1,0 +1,10 @@
+marks1 = int(input("enter mark 1:"))
+marks2 = int(input("enter mark 2:"))
+marks3 = int(input("enter mark 3:"))
+
+total_percentage = (100*(marks1+marks2+marks3))/300
+if(total_percentage>=40):
+    print("pass")
+
+else:
+    print("fail . try next yaer")
